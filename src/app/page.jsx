@@ -1,10 +1,14 @@
 import Image from 'next/image';
 import styles from '@styles/page.module.css';
+import ToDoForm from '@components/ToDoForm';
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}></main>
-    </div>
+    <main className={styles.main}>
+      <h1 className={styles.mainTitle}>
+        ToDo App by <span className={styles.highlight}>wannabedigital</span>
+      </h1>
+      <ToDoForm />
+    </main>
   );
 }

@@ -1,22 +1,18 @@
-.page {
-  display: flex;
-  min-height: 100vh;
-  align-items: center;
-  justify-content: center;
-}
-
 .main {
-  display: flex;
   min-height: 100vh;
   width: 100%;
-  max-width: 800px;
+  max-width: 1000px;
+  padding: 120px 60px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 16px;
+  padding-right: 16px;
+  display: flex;
   flex-direction: column;
   align-items: flex-start;
-  justify-content: space-between;
-  padding: 120px 60px;
+  outline: solid 1px #901515;
 }
 
-/* Enable hover only on non-touch devices */
 @media (hover: hover) and (pointer: fine) {
   a.primary:hover {
     background: #ededed;
@@ -31,6 +27,12 @@
 
 @media (max-width: 600px) {
   .main {
-    padding: 48px 24px;
+    padding: 0 24px;
   }
+}
+
+.highlight {
+  font-weight: 600;
+  color: #901515;
+  text-shadow: 0 -2px 2px #90151525;
 }

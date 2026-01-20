@@ -1,0 +1,9 @@
+.body {
+  padding-top: 40px;
+}
+
+.body,
+.list {
+  width: 100%;
+  outline: solid 1px #901515;
+}

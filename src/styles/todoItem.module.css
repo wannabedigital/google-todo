@@ -1,0 +1,24 @@
+.item {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+
+  * {
+    outline: solid 1px #901515;
+  }
+}
+
+.actions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.actionBtn {
+  aspect-ratio: 1;
+  width: 48px;
+}
